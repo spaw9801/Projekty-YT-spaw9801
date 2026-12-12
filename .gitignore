@@ -1,0 +1,17 @@
+# Hasła Wi-Fi i prywatna konfiguracja
+secrets.py
+
+# Pliki tymczasowe Pythona
+__pycache__/
+*.py[cod]
+
+# Pliki tymczasowe LTspice
+*.raw
+*.log
+*.op.raw
+*.fft
+
+# Pliki tymczasowe i kopie zapasowe KiCad
+*-backups/
+*.lck
+*.bak
