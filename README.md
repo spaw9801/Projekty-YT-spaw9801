@@ -9,7 +9,7 @@ Witaj w oficjalnym repozytorium kanału **spaw.9801**! Znajdziesz tutaj kompletn
 
 ### 1. 6-kanałowa Stacja Testująca Ogniwa 18650
 * **Mikrokontroler:** ESP32-WROVER (MicroPython + 8 MB PSRAM)
-* **Pomiary:** 2× INA3221 (napięcie i prąd 6 kanałów), 2× ADS1115 (7× termistor NTC 10 kΩ + kontrola zasilania 12 V)
+* **Pomiary:** 2× INA3221 (napięcie i prąd 6 kanałów), 2× ADS1015 (12-bitowy) lub 2× ADS1115 (16-bitowy) (7× termistor NTC 10 kΩ + kontrola zasilania 12 V)
 * **Sterowanie:** 2× ekspander MCP23017, driver ULN2803A, 3-stopniowa regulacja prądu ładowania `TP4056` (`255 / 735 / 1024 mA`)
 * **Interfejs:** Ekran dotykowy 3.5" IPS (`ST7796` + `FT6336U`), lokalny panel WWW (`WebSocket`), zapis logów `.csv` na kartę microSD oraz obsługa audio.
 
